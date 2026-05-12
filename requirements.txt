@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-experimental
+langchain-openai
+langchain-classic
+langchain-core
+faiss-cpu
+python-dotenv
+datasets
+openai
+streamlit
